@@ -21,6 +21,9 @@ Claude Code でこのフォルダを開けば、`CLAUDE.md` と `.claude/command
 | `/clip <path>`    | クリップをフレーム分解してシーン解析 |
 | `/track`          | 累積CSV更新＋推移グラフ生成 |
 | `/content`        | X/note/レポートのドラフト生成 |
+| `/podcast <試合>` | 分析を2人掛け合いのポッドキャスト台本に → `output/podcast_<id>.md` |
+| `/short <試合>`   | 分析を YouTube ショート（ゆっくり音声・縦型60秒）台本に → `output/short_<id>.md` |
+| `/notion <試合>`  | 分析・台本・グラフを Notion ページに出力（タイトル＝試合名 ｜ シーズン名 ｜ 年月日） |
 
 ## CLI（コマンド外でも使える）
 ```bash
@@ -28,6 +31,7 @@ python -m lib.tracker rebuild     # JSON群 → data/tracker.csv 再生成
 python -m lib.tracker summary     # 試合数・勝点・得失点
 python -m lib.charts              # output/ に goals_vs_xg / xgd / points を描画
 python -m lib.frames clip.mp4 --fps 2
+python -m lib.publish <id>        # Notion 用タイトル（試合名｜シーズン名｜年月日）＋メタ表を生成
 ```
 
 ## 同梱の実データ（ガンバ大阪 2026）
@@ -48,5 +52,13 @@ python -m lib.frames clip.mp4 --fps 2
 
 ## 拡張のヒント
 - `config/team.yaml` の `focus_team` で対象チーム切替、`rubric_weights` で採点の重み調整。
-- Notion/Slack 連携は MCP を `.mcp.json` に追加し、`/track` 後に通知やDB追記を足す。
+- **Notion 出力**：`/notion <試合>` で分析・台本・グラフ注記を1ページに公開。タイトルは
+  `lib/publish` が「試合名 ｜ シーズン名 ｜ 年月日」で固定生成。出力先は `config/team.yaml` の
+  `notion.parent_page_id` か `notion.data_source_id` を埋める（未設定ならワークスペース直下）。
+  Notion MCP（`mcp__Notion__*`）が必要。
+- **ポッドキャスト台本**：`/podcast <試合>` で2人掛け合いのラジオ台本を生成。構成・話者・尺は
+  `config/team.yaml` の `podcast`、ひな型は `templates/podcast_template.md`。
+- **YouTube ショート台本**：`/short <試合>` でゆっくり音声前提の縦型60秒台本を生成（魔理沙×霊夢・
+  テロップ指示つき）。構成・話者・尺は `config/team.yaml` の `short`、ひな型は `templates/short_template.md`。
+- Slack 連携は MCP を足し、`/track` 後に通知やDB追記を足す。
 - xG自動取得は対応ソースのAPI/スクレイパを `lib/` に足す（取得不可は null を維持）。

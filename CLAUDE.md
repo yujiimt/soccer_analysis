@@ -42,13 +42,16 @@
 | `/clip`   | 短いクリップをフレーム分解してシーン単位で解析 |
 | `/track`  | 累積トラッカー（`data/tracker.csv`）を更新し、推移グラフを描画 |
 | `/content`| 分析から X スレッド / note 記事 / レポートのドラフトを生成 |
+| `/podcast`| 分析を2人掛け合いのポッドキャスト台本に変換 → `output/podcast_<id>.md` |
+| `/short`  | 分析を YouTube ショート（ゆっくり音声・縦型60秒）の解説台本に変換 → `output/short_<id>.md` |
+| `/notion` | 分析・台本・グラフを Notion ページに出力（タイトル＝試合名 ｜ シーズン名 ｜ 年月日） |
 
 ## ディレクトリ
 
 ```
-lib/        計算・描画・トラッカー・フレーム抽出の実コード
+lib/        計算・描画・トラッカー・フレーム抽出・公開ヘルパーの実コード
 skills/     各工程の手順書（SKILL.md）
-templates/  分析テンプレ
+templates/  分析テンプレ・ポッドキャスト台本テンプレ
 config/     チーム設定・ルーブリックの重み・データソース
 data/       per-match JSON と累積 CSV（成果物の正本）
 output/     生成した記事・チャート・レポート
@@ -69,3 +72,7 @@ output/     生成した記事・チャート・レポート
   `data/matches/_schema.json` を参照。
 - トラッカーは last-write-wins。再計算は `python -m lib.tracker rebuild` で JSON から再生成。
 - チームは `config/team.yaml` の `focus_team` で切替（初期値: gamba-osaka）。
+- Notion 出力のタイトルは必ず「試合名 ｜ シーズン名 ｜ 年月日」。`python -m lib.publish <id>` が
+  決定論的に生成する（手で組まない）。公開先・尺・話者は `config/team.yaml` の `notion` / `podcast`。
+- ポッドキャスト台本は `output/podcast_<id>.md`。耳向けに数式・表・図は口語へ変換し、
+  未取得・推定・縦糸の口頭ルール（skills/podcast-script）を厳守する。
