@@ -1,0 +1,49 @@
+{
+  "id": "2026_01_cerezo_gamba",
+  "round": 1,
+  "date": "2026-02-07",
+  "competition": "明治安田J1百年構想リーグ WEST",
+  "venue_name": "ヤンマースタジアム長居",
+  "home_away": "A",
+  "result": "pk_win",
+  "one_liner": "支配率77%・19本・xG1.36をかけて0点。内容で圧倒しながら決め切れず、PKで勝点2を拾った初戦。",
+  "teams": {
+    "focus": {
+      "name": "ガンバ大阪", "formation": "4-2-3-1",
+      "gf": 0, "xg": 1.36, "shots": 19, "shots_on_target": null,
+      "possession": 77, "big_chances": null,
+      "pk_scored": 5, "pk_taken": 5
+    },
+    "opponent": {
+      "name": "セレッソ大阪", "formation": "4-2-3-1",
+      "gf": 0, "xg": null, "shots": null, "possession": 23,
+      "big_chances": null, "pk_scored": 4, "pk_taken": 5
+    }
+  },
+  "events": [
+    {"minute": 8, "type": "chance", "team": "focus", "detail": "決定機→ポスト"},
+    {"minute": 17, "type": "chance", "team": "focus", "detail": "決定機→クロスバー"},
+    {"minute": 40, "type": "chance", "team": "opponent", "detail": "喜田のシュートを東口が好守"},
+    {"minute": 41, "type": "red_card", "team": "opponent", "detail": "田中(H)退場→11対10"},
+    {"minute": 55, "type": "sub", "team": "focus", "detail": "ヒュメット投入"},
+    {"minute": 56, "type": "sub", "team": "focus", "detail": "ジェバリ投入"},
+    {"minute": 84, "type": "red_card", "team": "focus", "detail": "岸本2枚目→10対10"}
+  ],
+  "rubric": {
+    "creation": 7, "suppression": 7, "finishing": 2,
+    "possession": 5, "pressing": 7, "discipline": 3,
+    "composite": 5.2
+  },
+  "threads": [
+    "【事実】決定力0.00。xGは出るのに得点にならない構造が続くか",
+    "【推定】支配率77%は強さでなく『持てるが崩せない』前進の質の問題の可能性",
+    "【推定】不要な2枚目警告など規律が接戦を落とすリスク要因として反復するか",
+    "【事実】PK5/5の強さ。ただしPK依存は変動が大きい（縦糸として監視）"
+  ],
+  "provisional": true,
+  "sources": [
+    "Gamba/Cerezo 公式マッチレポート",
+    "FoxSports play-by-play (timeline)",
+    "betzona (poss/shots/xG 集計値・二次ソースのため暫定)"
+  ]
+}

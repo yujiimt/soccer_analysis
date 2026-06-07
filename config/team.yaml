@@ -1,0 +1,40 @@
+# 分析対象チームとパイプライン設定
+focus_team: gamba-osaka
+season: "2026"
+competition: "明治安田J1百年構想リーグ"
+
+# 勝点ルール（百年構想リーグ：引き分けなし・PK決着）
+points_rule:
+  win: 3
+  pk_win: 2
+  pk_loss: 1
+  loss: 0
+
+# 6軸ルーブリックの重み（合計が1.0でなくてもよい。内部で正規化する）
+rubric_weights:
+  creation: 1.0       # チャンス創出
+  suppression: 1.2    # 被チャンス抑制
+  finishing: 1.3      # 決定力
+  possession: 0.8     # 保持・前進の質
+  pressing: 1.0       # プレス強度
+  discipline: 1.0     # 規律
+
+# データソースの優先順位（上が優先）。一次→二次の順。
+data_sources:
+  primary:
+    - "J.LEAGUE Data Site (data.j-league.or.jp)"
+    - "クラブ公式マッチレポート"
+  secondary:
+    - "Football LAB"
+    - "FotMob (Opta)"
+    - "Sofascore (Opta)"
+  provisional_flag_for:
+    - "betting/aggregator sites"
+
+# 連載の縦糸（standing threads）— 毎節これらの更新を必ずチェックする
+standing_threads:
+  - "決定力（得点 vs xG）の推移"
+  - "被xG/被決定機の多さ＝守備強度"
+  - "保持はできるが崩せるか（前進の質）"
+  - "PK変換率の変動"
+  - "若手の台頭・スタメン化"

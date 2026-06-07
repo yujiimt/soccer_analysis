@@ -1,0 +1,47 @@
+{
+  "id": "2026_03_okayama_gamba",
+  "round": 3,
+  "date": "2026-02-22",
+  "competition": "明治安田J1百年構想リーグ WEST",
+  "venue_name": "JFE晴れの国スタジアム",
+  "home_away": "A",
+  "result": "win",
+  "one_liner": "2試合の0-0で抱えた『決め切れない』を、保持ではなく縦とプレスで解いて今季初勝利。",
+  "teams": {
+    "focus": {
+      "name": "ガンバ大阪", "formation": "4-2-3-1",
+      "gf": 2, "xg": null, "shots": null, "shots_on_target": null,
+      "possession": null, "big_chances": null,
+      "pk_scored": null, "pk_taken": null
+    },
+    "opponent": {
+      "name": "ファジアーノ岡山", "formation": null,
+      "gf": 1, "xg": null, "shots": null, "possession": null,
+      "big_chances": null, "pk_scored": null, "pk_taken": null
+    }
+  },
+  "events": [
+    {"minute": 14, "type": "goal", "team": "opponent", "detail": "ルカオ(PK)。中谷の右肘が立田に当たりPK献上"},
+    {"minute": 32, "type": "goal", "team": "focus", "detail": "ヒュメット。ジェバリ斜めパス→美藤倫の反転スルー→右足"},
+    {"minute": 76, "type": "goal", "team": "focus", "detail": "南野遥海(決勝)。プレス回収→山下仕掛け→こぼれを押し込む"},
+    {"minute": 90, "type": "note", "team": "focus", "detail": "東口7セーブ/岡山GK茺田5セーブ。被決定機は岡山が多い示唆"}
+  ],
+  "rubric": {
+    "creation": 6, "suppression": 4, "finishing": 8,
+    "possession": 6, "pressing": 7, "discipline": 4,
+    "composite": null
+  },
+  "threads": [
+    "【事実】2試合連続0-0→今節2得点。フィニッシュ問題が初解消",
+    "【推定】保持一辺倒からの脱却の兆し。得点源が『縦・プレス』にシフトする可能性",
+    "【推定】南野遥海ら若手のスタメン化（連戦・負傷で出番増→定着）",
+    "【推定】中谷のセットプレー対人/カード管理が中期の弱点化。東口頼みのリスク"
+  ],
+  "provisional": false,
+  "sources": [
+    "ファジアーノ岡山 公式（得点・木山監督コメント）",
+    "サッカーキング（得点経過・今季初勝点3）",
+    "livedoor/ライブドア（東口7セーブ・岡山GK5セーブ）",
+    "RK-3 ブログ（戦術考察）"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "_comment": "1試合 = 1ファイル。未取得の定量値は null のまま残す（捏造しない）。",
+  "id": "season_round_home_away (例: 2026_01_cerezo_gamba)",
+  "round": 1,
+  "date": "2026-02-07",
+  "competition": "明治安田J1百年構想リーグ WEST",
+  "venue_name": "ヤンマースタジアム長居",
+  "home_away": "A",
+  "result": "win | pk_win | pk_loss | loss",
+  "one_liner": "この試合の一行（結論）",
+  "teams": {
+    "focus": {
+      "name": "ガンバ大阪", "formation": "4-2-3-1",
+      "gf": 0, "xg": null, "shots": null, "shots_on_target": null,
+      "possession": null, "big_chances": null,
+      "pk_scored": null, "pk_taken": null
+    },
+    "opponent": {
+      "name": "セレッソ大阪", "formation": "4-2-3-1",
+      "gf": 0, "xg": null, "shots": null, "possession": null,
+      "big_chances": null, "pk_scored": null, "pk_taken": null
+    }
+  },
+  "events": [
+    {"minute": 41, "type": "red_card", "team": "opponent", "detail": "例"}
+  ],
+  "rubric": {
+    "creation": null, "suppression": null, "finishing": null,
+    "possession": null, "pressing": null, "discipline": null,
+    "composite": null
+  },
+  "threads": ["次に追う論点（推定は【推定】と明記）"],
+  "provisional": false,
+  "sources": ["URL or 媒体名"]
+}

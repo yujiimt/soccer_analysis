@@ -1,0 +1,44 @@
+{
+  "id": "2026_02_gamba_nagoya",
+  "round": 2,
+  "date": "2026-02-15",
+  "competition": "明治安田J1百年構想リーグ WEST",
+  "venue_name": "パナソニックスタジアム吹田",
+  "home_away": "H",
+  "result": "pk_loss",
+  "one_liner": "崩しの質は最高到達点（17本パスの幻のゴール）なのに、xGでは相手が上。不運と負傷で勝点を取りこぼした。",
+  "teams": {
+    "focus": {
+      "name": "ガンバ大阪", "formation": "4-2-3-1",
+      "gf": 0, "xg": 1.02, "shots": 17, "shots_on_target": null,
+      "possession": null, "big_chances": 0,
+      "pk_scored": 2, "pk_taken": 5
+    },
+    "opponent": {
+      "name": "名古屋グランパス", "formation": "3-4-2-1",
+      "gf": 0, "xg": 1.84, "shots": 21, "possession": null,
+      "big_chances": 2, "pk_scored": 3, "pk_taken": 5
+    }
+  },
+  "events": [
+    {"minute": 0, "type": "note", "team": "focus", "detail": "ヴィッシングvsミシャの新監督対決・パナスタ10周年"},
+    {"minute": 0, "type": "disallowed_goal", "team": "focus", "detail": "17本のパスを繋いだ崩しのフィニッシュが取り消し"},
+    {"minute": 0, "type": "injury", "team": "focus", "detail": "連続負傷退場で交代枠を使い切り、PK戦は10人で突入"}
+  ],
+  "rubric": {
+    "creation": 5, "suppression": 4, "finishing": 1,
+    "possession": 7, "pressing": 6, "discipline": 6,
+    "composite": null
+  },
+  "threads": [
+    "【事実】2試合連続0-0。フィニッシュ問題の継続",
+    "【推定】見た目（幻のゴール）ほど決定機を作れていない（xG1.02 vs 1.84）",
+    "【事実】PK変換率が5/5→2/5に急落。PK依存は諸刃",
+    "【推定】連戦＋負傷で選手層が薄くなる→ローテと若手起用の必然化"
+  ],
+  "provisional": false,
+  "sources": [
+    "FotMob/Opta (xG 1.02-1.84, shots 17-21, big chances 0-2)",
+    "Sporting News / サッカーキング (PK・幻のゴール・負傷)"
+  ]
+}
