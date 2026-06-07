@@ -22,6 +22,7 @@ Claude Code でこのフォルダを開けば、`CLAUDE.md` と `.claude/command
 | `/track`          | 累積CSV更新＋推移グラフ生成 |
 | `/content`        | X/note/レポートのドラフト生成 |
 | `/podcast <試合>` | 分析を2人掛け合いのポッドキャスト台本に → `output/podcast_<id>.md` |
+| `/short <試合>`   | 分析を YouTube ショート（ゆっくり音声・縦型60秒）台本に → `output/short_<id>.md` |
 | `/notion <試合>`  | 分析・台本・グラフを Notion ページに出力（タイトル＝試合名 ｜ シーズン名 ｜ 年月日） |
 
 ## CLI（コマンド外でも使える）
@@ -57,5 +58,7 @@ python -m lib.publish <id>        # Notion 用タイトル（試合名｜シー�
   Notion MCP（`mcp__Notion__*`）が必要。
 - **ポッドキャスト台本**：`/podcast <試合>` で2人掛け合いのラジオ台本を生成。構成・話者・尺は
   `config/team.yaml` の `podcast`、ひな型は `templates/podcast_template.md`。
+- **YouTube ショート台本**：`/short <試合>` でゆっくり音声前提の縦型60秒台本を生成（魔理沙×霊夢・
+  テロップ指示つき）。構成・話者・尺は `config/team.yaml` の `short`、ひな型は `templates/short_template.md`。
 - Slack 連携は MCP を足し、`/track` 後に通知やDB追記を足す。
 - xG自動取得は対応ソースのAPI/スクレイパを `lib/` に足す（取得不可は null を維持）。

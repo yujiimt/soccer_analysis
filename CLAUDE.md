@@ -43,6 +43,7 @@
 | `/track`  | 累積トラッカー（`data/tracker.csv`）を更新し、推移グラフを描画 |
 | `/content`| 分析から X スレッド / note 記事 / レポートのドラフトを生成 |
 | `/podcast`| 分析を2人掛け合いのポッドキャスト台本に変換 → `output/podcast_<id>.md` |
+| `/short`  | 分析を YouTube ショート（ゆっくり音声・縦型60秒）の解説台本に変換 → `output/short_<id>.md` |
 | `/notion` | 分析・台本・グラフを Notion ページに出力（タイトル＝試合名 ｜ シーズン名 ｜ 年月日） |
 
 ## ディレクトリ
